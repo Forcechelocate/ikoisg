@@ -1,0 +1,4 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+scratch/fix_double_noqa.py
+scratch/sim115_fix.py
+uv.lock
